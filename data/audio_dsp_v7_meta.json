@@ -1,0 +1,7 @@
+{
+  "fps": 60,
+  "n_frames": 12715,
+  "stride": 80,
+  "layout": "wave64(int8[64]),harm(u8),perc(u8),centroid(u8),flux(u8),chroma12(u8[12])",
+  "bytes": 1017200
+}

@@ -1,0 +1,21 @@
+{
+  "name": "world-execute-me-gemini-mv",
+  "version": "12.0.0",
+  "type": "module",
+  "description": "Code-driven 4K 120/300fps animated MV for Mili's \"world.execute(me);\" powered by WebGL2, Canvas2D 3D/4D geometry, 4-Ink SpriteFX & zero-readback GPU mastering.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pingguozhu071-sys/world-execute-me-gemini-mv.git"
+  },
+  "scripts": {
+    "preview": "node export/server.mjs",
+    "export:1080p60": "node export/export.mjs --width 1920 --height 1080 --fps 60",
+    "export:4k60": "node export/export.mjs --width 3840 --height 2160 --fps 60",
+    "export:4k120": "node export/export.mjs --width 3840 --height 2160 --fps 120",
+    "export:4k300": "node export/export.mjs --width 3840 --height 2160 --fps 300"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

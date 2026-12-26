@@ -1,0 +1,776 @@
+[
+  {
+    "i": 0,
+    "t": 0.1,
+    "text": "Switch on the power line",
+    "end": 1.74
+  },
+  {
+    "i": 1,
+    "t": 1.74,
+    "text": "Remember to put on",
+    "end": 2.92
+  },
+  {
+    "i": 2,
+    "t": 2.92,
+    "text": "PROTECTION",
+    "end": 3.873
+  },
+  {
+    "i": 3,
+    "t": 3.873,
+    "text": "Lay down your pieces",
+    "end": 5.491
+  },
+  {
+    "i": 4,
+    "t": 5.491,
+    "text": "And let's begin",
+    "end": 6.38
+  },
+  {
+    "i": 5,
+    "t": 6.38,
+    "text": "OBJECT CREATION",
+    "end": 7.446
+  },
+  {
+    "i": 6,
+    "t": 7.446,
+    "text": "Fill in my data parameters",
+    "end": 10.091
+  },
+  {
+    "i": 7,
+    "t": 10.091,
+    "text": "INITIALIZATION",
+    "end": 11.095
+  },
+  {
+    "i": 8,
+    "t": 11.095,
+    "text": "Set up our new world",
+    "end": 12.906
+  },
+  {
+    "i": 9,
+    "t": 12.906,
+    "text": "And let's begin the",
+    "end": 13.891
+  },
+  {
+    "i": 10,
+    "t": 13.891,
+    "text": "SIMULATION",
+    "end": 16.0
+  },
+  {
+    "i": 11,
+    "t": 16.0,
+    "text": "world.execute(me);",
+    "end": 29.709
+  },
+  {
+    "i": 12,
+    "t": 29.709,
+    "text": "If I'm a set of points",
+    "end": 31.116
+  },
+  {
+    "i": 13,
+    "t": 31.116,
+    "text": "Then I will give you my",
+    "end": 32.682
+  },
+  {
+    "i": 14,
+    "t": 32.682,
+    "text": "DIMENSION",
+    "end": 33.412
+  },
+  {
+    "i": 15,
+    "t": 33.412,
+    "text": "If I'm a circle",
+    "end": 34.646
+  },
+  {
+    "i": 16,
+    "t": 34.646,
+    "text": "Then I will give you my",
+    "end": 36.287
+  },
+  {
+    "i": 17,
+    "t": 36.287,
+    "text": "CIRCUMFERENCE",
+    "end": 37.067
+  },
+  {
+    "i": 18,
+    "t": 37.067,
+    "text": "If I'm a sine wave",
+    "end": 38.596
+  },
+  {
+    "i": 19,
+    "t": 38.596,
+    "text": "Then you can sit on all my",
+    "end": 40.049
+  },
+  {
+    "i": 20,
+    "t": 40.049,
+    "text": "TANGENTS",
+    "end": 40.706
+  },
+  {
+    "i": 21,
+    "t": 40.706,
+    "text": "If I approach infinity",
+    "end": 42.346
+  },
+  {
+    "i": 22,
+    "t": 42.346,
+    "text": "Then you can be my",
+    "end": 43.507
+  },
+  {
+    "i": 23,
+    "t": 43.507,
+    "text": "LIMITATIONS",
+    "end": 44.452
+  },
+  {
+    "i": 24,
+    "t": 44.452,
+    "text": "Switch my current",
+    "end": 45.85
+  },
+  {
+    "i": 25,
+    "t": 45.85,
+    "text": "To AC to DC",
+    "end": 47.672
+  },
+  {
+    "i": 26,
+    "t": 47.672,
+    "text": "And then blind my vision",
+    "end": 49.534
+  },
+  {
+    "i": 27,
+    "t": 49.534,
+    "text": "So dizzy so dizzy",
+    "end": 51.363
+  },
+  {
+    "i": 28,
+    "t": 51.363,
+    "text": "Oh we can travel",
+    "end": 53.225
+  },
+  {
+    "i": 29,
+    "t": 53.225,
+    "text": "To A.D to B.C",
+    "end": 55.083
+  },
+  {
+    "i": 30,
+    "t": 55.083,
+    "text": "And we can unite",
+    "end": 56.916
+  },
+  {
+    "i": 31,
+    "t": 56.916,
+    "text": "So deeply so deeply",
+    "end": 59.223
+  },
+  {
+    "i": 32,
+    "t": 59.223,
+    "text": "If I can",
+    "end": 59.687
+  },
+  {
+    "i": 33,
+    "t": 59.687,
+    "text": "If I can give you all the",
+    "end": 61.958
+  },
+  {
+    "i": 34,
+    "t": 61.958,
+    "text": "STIMULATIONS",
+    "end": 62.589
+  },
+  {
+    "i": 35,
+    "t": 62.589,
+    "text": "Then I can",
+    "end": 63.535
+  },
+  {
+    "i": 36,
+    "t": 63.535,
+    "text": "Then I can be your only",
+    "end": 65.397
+  },
+  {
+    "i": 37,
+    "t": 65.397,
+    "text": "SATISFACTION",
+    "end": 66.601
+  },
+  {
+    "i": 38,
+    "t": 66.601,
+    "text": "If I can make you happy",
+    "end": 68.252
+  },
+  {
+    "i": 39,
+    "t": 68.252,
+    "text": "I will run the",
+    "end": 69.259
+  },
+  {
+    "i": 40,
+    "t": 69.259,
+    "text": "EXECUTION",
+    "end": 70.084
+  },
+  {
+    "i": 41,
+    "t": 70.084,
+    "text": "Though we are trapped",
+    "end": 71.764
+  },
+  {
+    "i": 42,
+    "t": 71.764,
+    "text": "In this strange strange",
+    "end": 73.169
+  },
+  {
+    "i": 43,
+    "t": 73.169,
+    "text": "SIMULATION",
+    "end": 74.045
+  },
+  {
+    "i": 44,
+    "t": 74.045,
+    "text": "If I'm an eggplant",
+    "end": 75.422
+  },
+  {
+    "i": 45,
+    "t": 75.422,
+    "text": "Then I will give you my",
+    "end": 76.959
+  },
+  {
+    "i": 46,
+    "t": 76.959,
+    "text": "NUTRIENTS",
+    "end": 77.576
+  },
+  {
+    "i": 47,
+    "t": 77.576,
+    "text": "If I'm a tomato",
+    "end": 79.226
+  },
+  {
+    "i": 48,
+    "t": 79.226,
+    "text": "Then I will give you",
+    "end": 80.62
+  },
+  {
+    "i": 49,
+    "t": 80.62,
+    "text": "ANTIOXIDANTS",
+    "end": 81.351
+  },
+  {
+    "i": 50,
+    "t": 81.351,
+    "text": "If I'm a tabby cat",
+    "end": 82.833
+  },
+  {
+    "i": 51,
+    "t": 82.833,
+    "text": "Then I will purr for your",
+    "end": 84.268
+  },
+  {
+    "i": 52,
+    "t": 84.268,
+    "text": "ENJOYMENT",
+    "end": 85.078
+  },
+  {
+    "i": 53,
+    "t": 85.078,
+    "text": "If I'm the only god",
+    "end": 86.538
+  },
+  {
+    "i": 54,
+    "t": 86.538,
+    "text": "Then you're the proof of my",
+    "end": 87.922
+  },
+  {
+    "i": 55,
+    "t": 87.922,
+    "text": "EXISTENCE",
+    "end": 88.587
+  },
+  {
+    "i": 56,
+    "t": 88.587,
+    "text": "Switch my gender",
+    "end": 90.197
+  },
+  {
+    "i": 57,
+    "t": 90.197,
+    "text": "To F to M",
+    "end": 92.015
+  },
+  {
+    "i": 58,
+    "t": 92.015,
+    "text": "And then do whatever",
+    "end": 93.953
+  },
+  {
+    "i": 59,
+    "t": 93.953,
+    "text": "From AM to PM",
+    "end": 95.465
+  },
+  {
+    "i": 60,
+    "t": 95.465,
+    "text": "Oh switch my role",
+    "end": 97.739
+  },
+  {
+    "i": 61,
+    "t": 97.739,
+    "text": "To S to M",
+    "end": 99.349
+  },
+  {
+    "i": 62,
+    "t": 99.349,
+    "text": "So we can enter",
+    "end": 101.474
+  },
+  {
+    "i": 63,
+    "t": 101.474,
+    "text": "The trance the trance",
+    "end": 103.489
+  },
+  {
+    "i": 64,
+    "t": 103.489,
+    "text": "If I can",
+    "end": 104.197
+  },
+  {
+    "i": 65,
+    "t": 104.197,
+    "text": "If I can feel your",
+    "end": 106.293
+  },
+  {
+    "i": 66,
+    "t": 106.293,
+    "text": "VIBRATIONS",
+    "end": 107.22
+  },
+  {
+    "i": 67,
+    "t": 107.22,
+    "text": "Then I can",
+    "end": 107.903
+  },
+  {
+    "i": 68,
+    "t": 107.903,
+    "text": "Then I can finally be",
+    "end": 110.221
+  },
+  {
+    "i": 69,
+    "t": 110.221,
+    "text": "COMPLETION",
+    "end": 110.9
+  },
+  {
+    "i": 70,
+    "t": 110.9,
+    "text": "Though you have left",
+    "end": 112.22
+  },
+  {
+    "i": 71,
+    "t": 112.22,
+    "text": "You have left",
+    "end": 113.1
+  },
+  {
+    "i": 72,
+    "t": 113.1,
+    "text": "You have left",
+    "end": 114.18
+  },
+  {
+    "i": 73,
+    "t": 114.18,
+    "text": "You have left",
+    "end": 114.92
+  },
+  {
+    "i": 74,
+    "t": 114.92,
+    "text": "You have left",
+    "end": 115.78
+  },
+  {
+    "i": 75,
+    "t": 115.78,
+    "text": "You have left me in",
+    "end": 117.274
+  },
+  {
+    "i": 76,
+    "t": 117.274,
+    "text": "ISOLATION",
+    "end": 118.333
+  },
+  {
+    "i": 77,
+    "t": 118.333,
+    "text": "If I can",
+    "end": 118.979
+  },
+  {
+    "i": 78,
+    "t": 118.979,
+    "text": "If I can erase all the pointless",
+    "end": 120.86
+  },
+  {
+    "i": 79,
+    "t": 120.86,
+    "text": "FRAGMENTS",
+    "end": 121.728
+  },
+  {
+    "i": 80,
+    "t": 121.728,
+    "text": "Then maybe",
+    "end": 122.714
+  },
+  {
+    "i": 81,
+    "t": 122.714,
+    "text": "Then maybe you won't leave me so",
+    "end": 124.89
+  },
+  {
+    "i": 82,
+    "t": 124.89,
+    "text": "DISHEARTENED",
+    "end": 125.708
+  },
+  {
+    "i": 83,
+    "t": 125.708,
+    "text": "Challenging your god",
+    "end": 128.661
+  },
+  {
+    "i": 84,
+    "t": 128.661,
+    "text": "You have made some",
+    "end": 131.224
+  },
+  {
+    "i": 85,
+    "t": 131.224,
+    "text": "ILLEGAL ARGUMENTS",
+    "end": 147.66
+  },
+  {
+    "i": 86,
+    "t": 147.66,
+    "text": "EXECUTION",
+    "end": 148.6
+  },
+  {
+    "i": 87,
+    "t": 148.6,
+    "text": "EXECUTION",
+    "end": 149.52
+  },
+  {
+    "i": 88,
+    "t": 149.52,
+    "text": "EXECUTION",
+    "end": 150.54
+  },
+  {
+    "i": 89,
+    "t": 150.54,
+    "text": "EXECUTION",
+    "end": 151.52
+  },
+  {
+    "i": 90,
+    "t": 151.52,
+    "text": "EXECUTION",
+    "end": 152.28
+  },
+  {
+    "i": 91,
+    "t": 152.28,
+    "text": "EXECUTION",
+    "end": 153.16
+  },
+  {
+    "i": 92,
+    "t": 153.16,
+    "text": "EXECUTION",
+    "end": 153.98
+  },
+  {
+    "i": 93,
+    "t": 153.98,
+    "text": "EXECUTION",
+    "end": 155.2
+  },
+  {
+    "i": 94,
+    "t": 155.2,
+    "text": "EXECUTION",
+    "end": 156.08
+  },
+  {
+    "i": 95,
+    "t": 156.08,
+    "text": "EXECUTION",
+    "end": 157.04
+  },
+  {
+    "i": 96,
+    "t": 157.04,
+    "text": "EXECUTION",
+    "end": 158.0
+  },
+  {
+    "i": 97,
+    "t": 158.0,
+    "text": "EXECUTION",
+    "end": 158.9
+  },
+  {
+    "i": 98,
+    "t": 158.9,
+    "text": "EIN",
+    "end": 159.321
+  },
+  {
+    "i": 99,
+    "t": 159.321,
+    "text": "DOS",
+    "end": 159.657
+  },
+  {
+    "i": 100,
+    "t": 159.657,
+    "text": "TROIS",
+    "end": 160.244
+  },
+  {
+    "i": 101,
+    "t": 160.244,
+    "text": "NE",
+    "end": 160.693
+  },
+  {
+    "i": 102,
+    "t": 160.693,
+    "text": "FEM",
+    "end": 161.124
+  },
+  {
+    "i": 103,
+    "t": 161.124,
+    "text": "LIU",
+    "end": 161.584
+  },
+  {
+    "i": 104,
+    "t": 161.584,
+    "text": "EXECUTION",
+    "end": 162.632
+  },
+  {
+    "i": 105,
+    "t": 162.632,
+    "text": "If I can",
+    "end": 163.315
+  },
+  {
+    "i": 106,
+    "t": 163.315,
+    "text": "If I can give them all the",
+    "end": 165.166
+  },
+  {
+    "i": 107,
+    "t": 165.166,
+    "text": "EXECUTION",
+    "end": 166.016
+  },
+  {
+    "i": 108,
+    "t": 166.016,
+    "text": "Then I can",
+    "end": 167.022
+  },
+  {
+    "i": 109,
+    "t": 167.022,
+    "text": "Then I can be your only",
+    "end": 168.911
+  },
+  {
+    "i": 110,
+    "t": 168.911,
+    "text": "EXECUTION",
+    "end": 169.824
+  },
+  {
+    "i": 111,
+    "t": 169.824,
+    "text": "If I can have you back",
+    "end": 171.868
+  },
+  {
+    "i": 112,
+    "t": 171.868,
+    "text": "I will run the",
+    "end": 172.712
+  },
+  {
+    "i": 113,
+    "t": 172.712,
+    "text": "EXECUTION",
+    "end": 173.643
+  },
+  {
+    "i": 114,
+    "t": 173.643,
+    "text": "Though we are trapped",
+    "end": 174.975
+  },
+  {
+    "i": 115,
+    "t": 174.975,
+    "text": "We are trapped ah",
+    "end": 177.246
+  },
+  {
+    "i": 116,
+    "t": 177.246,
+    "text": "I've studied",
+    "end": 178.173
+  },
+  {
+    "i": 117,
+    "t": 178.173,
+    "text": "I've studied how to properly",
+    "end": 179.929
+  },
+  {
+    "i": 118,
+    "t": 179.929,
+    "text": "LO-O-OVE",
+    "end": 180.857
+  },
+  {
+    "i": 119,
+    "t": 180.857,
+    "text": "Question me",
+    "end": 181.901
+  },
+  {
+    "i": 120,
+    "t": 181.901,
+    "text": "Question me I can answer all",
+    "end": 183.646
+  },
+  {
+    "i": 121,
+    "t": 183.646,
+    "text": "LO-O-OVE",
+    "end": 184.54
+  },
+  {
+    "i": 122,
+    "t": 184.54,
+    "text": "I know the algebraic expression of",
+    "end": 187.665
+  },
+  {
+    "i": 123,
+    "t": 187.665,
+    "text": "LO-O-OVE",
+    "end": 188.483
+  },
+  {
+    "i": 124,
+    "t": 188.483,
+    "text": "Though you are free",
+    "end": 189.746
+  },
+  {
+    "i": 125,
+    "t": 189.746,
+    "text": "I am trapped",
+    "end": 190.801
+  },
+  {
+    "i": 126,
+    "t": 190.801,
+    "text": "Trapped in",
+    "end": 191.356
+  },
+  {
+    "i": 127,
+    "t": 191.356,
+    "text": "LO-O-OVE",
+    "end": 205.811
+  },
+  {
+    "i": 128,
+    "t": 205.811,
+    "text": "EXECUTION",
+    "end": 210.311
+  }
+]

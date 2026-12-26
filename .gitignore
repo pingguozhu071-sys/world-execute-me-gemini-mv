@@ -1,0 +1,28 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.chrome_profile/
+.chrome_cover/
+.chrome_*/
+
+# Copyrighted user-supplied audio & rendered videos (never commit!)
+audio/
+output/
+storyboard_review/
+*.flac
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mkv
+*.mov
+*.h264
+*.hevc
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
